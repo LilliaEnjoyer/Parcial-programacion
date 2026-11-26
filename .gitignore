@@ -1,0 +1,10 @@
+target/
+*.db
+*.db-journal
+.vscode/
+
+*.zip
+*.rar
+*.class
+*.db-wal
+*.db-shm
