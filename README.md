@@ -1,5 +1,5 @@
 # Parcial programacion - LabLibre — Variante 2
-Estudiante: [Completar nombre]
+Estudiante: Samuel Londoño Mayorga
 
 Java 17 o superior, Swing, Maven y MySQL/MariaDB mediante JDBC. Se utiliza XAMPP para iniciar el servidor y phpMyAdmin para importar y administrar la base de datos `lablibre` (una tabla).
 
